@@ -1,0 +1,8 @@
+**Please Note**
+I've opted to do these on a tumblr blog I already have set up to sell HTML/CSS/JS code off of for forum-based sites. There will be a set tag, so if you want to view all milestone blogs at once, you can use this link:
+
+[The Observation Trail Tag](http://codesbylux.tumblr.com/tagged/theobservationtrail)
+
+Beyond this, each individual blog post will be linked below.
+
+**Milestone #1:** [click here](https://codesbylux.tumblr.com/post/182229911346/the-observation-trail-update-1-so-for-anyone)
