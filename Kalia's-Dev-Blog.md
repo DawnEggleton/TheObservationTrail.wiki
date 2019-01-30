@@ -4,4 +4,5 @@ I've created a custom tumblr to track the progress of the project.
 There is a small developer community on tumblr; however I am focusing on the visual aspects of our project, and visual media gets more attention on that platform. 
 
 [Milestone #1](https://observationtraildev.tumblr.com/post/182269371190/milestone-1-hello-world)
+
 [Milestone #2](https://observationtraildev.tumblr.com/post/182413326000/milestone-2-work-in-progress)
