@@ -8,3 +8,5 @@ There is a small developer community on tumblr; however I am focusing on the vis
 [Milestone #2](https://observationtraildev.tumblr.com/post/182413326000/milestone-2-work-in-progress)
 
 [Milestone #3](https://observationtraildev.tumblr.com/post/182568800540/milestone3-graphic-development)
+
+[Milestone #4](https://observationtraildev.tumblr.com/post/182771730135/milestone4-its-modeling-time-as-we-begin)
