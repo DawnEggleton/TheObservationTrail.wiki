@@ -14,3 +14,5 @@ Beyond this, each individual blog post will be linked below.
 **Milestone #4:** [click here](https://codesbylux.tumblr.com/post/182746257696/the-observation-trail-update-4-hours-spent)
 
 **Milestone #5:** [click here](https://codesbylux.tumblr.com/post/183082403966/the-observation-trail-5-hours-spent-10)
+
+**Milestone #6:** [click here](https://codesbylux.tumblr.com/post/183253295846/the-observation-trail-update-6-hours-spent-5)
