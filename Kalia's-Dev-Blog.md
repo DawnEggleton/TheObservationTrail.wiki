@@ -14,3 +14,6 @@ There is a small developer community on tumblr; however I am focusing on the vis
 [Milestone #5](https://observationtraildev.tumblr.com/post/183070803595/milestone-update-5-alpha-and-modeling-time-2)
 
 [Milestone #6](https://observationtraildev.tumblr.com/post/183252162550/milestone-update-6-raccoon-this-week-was-spent)
+
+[Milestone #7](https://observationtraildev.tumblr.com/post/183401651090/milestone-update-7-snowy-owl-more-this-was)
+_[If the video does not work on that post, it is available here ](https://drive.google.com/open?id=13SAXOXFW7WZjyGFsXbJtvw77_ecv0OMZ)_
