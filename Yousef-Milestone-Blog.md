@@ -19,3 +19,6 @@ https://yarproductions88939d.myportfolio.com/milestone6
 
 Milestone 7
 https://yarproductions88939d.myportfolio.com/milestone-7
+
+Milestone 8
+https://yarproductions88939d.myportfolio.com/milestone-8
