@@ -21,3 +21,5 @@ _[If the video does not work on that post, it is available here ](https://drive.
 [Milestone #8](https://observationtraildev.tumblr.com/post/183567005890/milestone-update-8)
 
 [Milestone #9](https://observationtraildev.tumblr.com/post/183737115165/milestone-update-9)
+
+[Milestone #10](https://observationtraildev.tumblr.com/post/183904492915/milestone-update-10)
